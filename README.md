@@ -65,7 +65,7 @@ It provides users with password strength evaluation, message encryption and decr
 
 ## Learning Outcomes
 
-Through this project, we practiced:
+This Project help us understanding:
 
 - 8086 Assembly Language programming.
 - Register operations and memory addressing.
